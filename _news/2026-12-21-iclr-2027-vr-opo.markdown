@@ -1,0 +1,4 @@
+---
+title: "Our paper <b>Variance-Reduced Off-Policy Preference Optimization via Regularizer Correction</b> was accepted at <b style='color:#EC008B;'>ICLR 2027</b>."
+date: 2026-12-21 00:00:01 +09:00
+---
