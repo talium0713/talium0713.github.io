@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Variance-Reduced Off-Policy Preference Optimization via Regularizer Correction"
-date:   2026-06-04 20:25:00 +00:00
+date:   2026-12-21 00:00:00 +00:00
 image: images/vr_opo.png
 categories: ['International Conference']
 author: "Taehyun Cho"
