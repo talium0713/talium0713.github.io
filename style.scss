@@ -55,6 +55,15 @@
   font-display: swap;
 }
 
+// Handwritten face for the name in the banner and the header.
+@font-face {
+  font-family: 'Patrick Hand';
+  src: url('/fonts/PatrickHand-Regular-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /**************/
 /* BASE RULES */
 /**************/
@@ -223,6 +232,22 @@ h1 {
   font-size: 32px;
   font-weight: 700;
   letter-spacing: -0.2px;
+}
+
+.top-fixed-banner .banner-title,
+.top-fixed-banner .banner-title:visited {
+  font-family: 'Patrick Hand', 'Roboto Slab', cursive;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.header-text h1 {
+  font-family: 'Patrick Hand', 'Roboto Slab', cursive;
+  font-size: 42px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.1;
 }
 
 .top-fixed-banner a:hover,
@@ -450,6 +475,18 @@ span.highlight {
   border-bottom-right-radius: 14px;
 }
 
+.pub-row .pub-text-cell {
+  transition: background .7s ease, box-shadow .2s ease, transform .2s ease, border-color .2s ease;
+}
+
+.easter-toggle:checked ~ .page-wrap .pub-row .pub-text-cell {
+  background: #fdeef7;
+}
+
+.easter-toggle:checked ~ .page-wrap .pub-text-cell a {
+  border-color: #f6c6e1;
+}
+
 .pub-row:hover td {
   border-color: #d3deec;
   box-shadow: 0 8px 20px rgba(21, 45, 78, 0.12);
@@ -611,6 +648,14 @@ span.highlight {
     font-size: 30px;
   }
 
+  .top-fixed-banner .banner-title {
+    font-size: 31px;
+  }
+
+  .header-text h1 {
+    font-size: 36px;
+  }
+
   .banner-nav {
     display: none;
   }
@@ -699,8 +744,8 @@ span.highlight {
   }
 
   .profile-easter {
-    width: 82%;
-    max-width: 340px;
+    width: 56%;
+    max-width: 240px;
   }
 
   .profile-easter .profile-image {
@@ -753,11 +798,22 @@ span.highlight {
     border-spacing: 0 14px !important;
   }
 
+  // Stacked cards read as one box: rounded outer corners, straight seam
+  // where the figure meets the text, as in the side-by-side desktop card.
   .pub-row .pub-image-cell,
   .pub-row .pub-text-cell {
     border-left: 1px solid #e5ebf3;
     border-right: 1px solid #e5ebf3;
-    border-radius: 12px;
+  }
+
+  .pub-row .pub-image-cell {
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .pub-row .pub-text-cell {
+    border-top: none;
+    border-radius: 0 0 12px 12px;
   }
 
   .pub-text-cell a {
