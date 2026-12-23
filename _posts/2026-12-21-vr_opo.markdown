@@ -7,6 +7,7 @@ categories: ['International Conference']
 author: "Taehyun Cho"
 authors: "<b>Taehyun Cho</b>, Amirabbas Afzali, Suhwan Kim, Tim G. J. Rudner"
 venue: ICLR 2027
+project: https://talium0713.github.io/canonical-correction/
 paper: /pdfs/vr_opo_iclr2027.pdf
 arxiv:
 video: /videos/vr_opo_iclr2027.mp4
