@@ -13,5 +13,5 @@ arxiv:
 video: /videos/vr_opo_iclr2027.mp4
 slides:
 code:
-poster: /pdfs/vr_opo_iclr2027_poster.pdf
+poster: /canonical-correction/poster.pdf
 ---
