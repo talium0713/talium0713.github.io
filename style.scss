@@ -656,8 +656,14 @@ span.highlight {
     font-size: 36px;
   }
 
-  .banner-nav {
+  // Section links are hidden on small screens; the blog link stays.
+  .banner-nav a:not(.nav-blog) {
     display: none;
+  }
+
+  .banner-nav a.nav-blog,
+  .banner-nav a.nav-blog:visited {
+    font-size: 17px;
   }
 
   h1 {
