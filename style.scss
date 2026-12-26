@@ -55,10 +55,10 @@
   font-display: swap;
 }
 
-// Handwritten face for the name in the banner and the header.
+// Computer Modern (LaTeX default) for the name in the banner and the header.
 @font-face {
-  font-family: 'Patrick Hand';
-  src: url('/fonts/PatrickHand-Regular-latin.woff2') format('woff2');
+  font-family: 'Computer Modern';
+  src: url('/fonts/ComputerModern-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -236,15 +236,15 @@ h1 {
 
 .top-fixed-banner .banner-title,
 .top-fixed-banner .banner-title:visited {
-  font-family: 'Patrick Hand', 'Roboto Slab', cursive;
-  font-size: 34px;
+  font-family: 'Computer Modern', 'Latin Modern Roman', Georgia, serif;
+  font-size: 30px;
   font-weight: 400;
   letter-spacing: 0;
 }
 
 .header-text h1 {
-  font-family: 'Patrick Hand', 'Roboto Slab', cursive;
-  font-size: 42px;
+  font-family: 'Computer Modern', 'Latin Modern Roman', Georgia, serif;
+  font-size: 40px;
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.1;
@@ -649,11 +649,11 @@ span.highlight {
   }
 
   .top-fixed-banner .banner-title {
-    font-size: 31px;
+    font-size: 27px;
   }
 
   .header-text h1 {
-    font-size: 36px;
+    font-size: 35px;
   }
 
   // Section links are hidden on small screens; the blog link stays.
