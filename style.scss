@@ -178,6 +178,12 @@ h1 {
   border-radius: 14px;
 }
 
+// Anchored to the top so the photo stays put when the bio opens beside it.
+.header-photo {
+  vertical-align: top;
+  padding-top: 61px !important;
+}
+
 // Third-person bio for talk introductions, opened from the link row.
 .bio-toggle {
   padding: 0;
